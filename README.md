@@ -4,7 +4,7 @@
 * **Aluna:** Giulia Wanderley Oliveira
 * **Turma:** TDS-166
 * **Tema:** Projeto 6 — Portal de Games
-* **Link do site publicado (GitHub Pages):** `https://[seu-usuario].github.io/[nome-do-repositorio]/`
+* **Link do site publicado (GitHub Pages):** `https://giulia-oliveira3.github.io/Press-Start/`
 
 ## Descrição Resumida do Site
 O **Press Start** é um portal estático dedicado ao universo dos jogos eletrônicos, desenvolvido integralmente com **HTML5** e **CSS3** (sem uso de JavaScript, frameworks, Flexbox, Grid ou media queries), reunindo fichas descritivas, classificações por critérios, tabelas comparativas de hardware/plataformas e um glossário técnico.
