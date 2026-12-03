@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600&display=swap');
+
+body {
+  font-family: 'Plus Jakarta Sans', Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: 0.2px;
+  color: #1c1917;
+  background-color: #f4f1ea;
+  margin: 0;
+  padding: 0;
+}
+
+.topo-site {
+  background: linear-gradient(90deg, #1e3a8a, #b91c1c);
+  padding: 18px 24px;
+  border-bottom: 3px solid #991b1b;
+}
+
+.logo-marca {
+  font-family: 'Chakra Petch', Impact, Arial, sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0 0 10px 0;
+  color: #ffffff;
+}
+
+.logo-marca a {
+  text-decoration: none;
+}
+
+.menu-principal a {
+  display: inline-block;
+  margin-right: 16px;
+  padding: 4px 2px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+
+a:link {
+  color: #b91c1c;
+}
+
+a:visited {
+  color: #1e3a8a;
+}
+
+a:hover {
+  color: #1c1917;
+  text-decoration: underline;
+}
+
+a:focus {
+  color: #b91c1c;
+  outline: 2px solid #1e3a8a;
+}
+
+a:active {
+  color: rgb(180, 83, 9);
+}
+
+/* Links no cabeçalho: contraste alto sobre fundo escuro */
+.topo-site a:link,
+.logo-marca a:link {
+  color: #ffffff;
+}
+
+.topo-site a:visited,
+.logo-marca a:visited {
+  color: #e2e8f0;
+}
+
+.topo-site a:hover,
+.topo-site a:focus,
+.logo-marca a:hover,
+.logo-marca a:focus {
+  color: #fde047;
+  text-decoration: underline;
+}
+
+.topo-site a:active,
+.logo-marca a:active {
+  color: #fca5a5;
+}
+
+.container-principal {
+  width: 90%;
+  max-width: 960px;
+  margin: 24px auto;
+}
+
+.secao-destaque {
+  background-color: #1e293b;
+  background-image: url("imagens/banner-retro-claro.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: scroll;
+  border: 1px solid #d6d3d1;
+  border-radius: 8px;
+  padding: 64px 40px;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+h1 {
+  font-family: 'Chakra Petch', Impact, Arial, sans-serif;
+  font-size: 2.2rem;
+  text-transform: uppercase;
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #fd1e1e;
+}
+
+h2 {
+  font-family: 'Chakra Petch', Impact, Arial, sans-serif;
+  font-size: 1.5rem;
+  color: #b91c1c;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+h3 {
+  font-family: 'Chakra Petch', Impact, Arial, sans-serif;
+  font-size: 1.2rem;
+  color: #1c1917;
+  margin-top: 10px;
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+.secao-conteudo {
+  background-color: #ffffff;
+  border: 1px solid #d6d3d1;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.secao-conteudo2 {
+  background-color: #ffffff;
+  border: 1px solid #d6d3d1;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.bloco-jogo {
+  background-color: rgb(235, 231, 222);
+  border: 1px solid #a8a29e;
+  border-radius: 6px;
+  padding: 16px;
+  margin-top: 16px;
+  text-align: center;
+}
+
+.capa-jogo {
+  width: 240px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 3px solid #a8a29e;
+  background-color: #f4f1ea;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+}
+
+th,
+td {
+  border: 1px solid #a8a29e;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  font-family: 'Chakra Petch', Impact, Arial, sans-serif;
+}
+
+tr:nth-child(even) {
+  background-color: rgb(235, 231, 222);
+}
+
+.link-acao {
+  font-weight: 600;
+}
+
+.central {
+  text-align: center;
+}
+
+.galeria-gifs {
+  text-align: center;
+  margin-top: 12px;
+}
+
+.galeria-gifs img {
+  display: inline-block;
+  width: 200px;
+  height: auto;
+  margin: 0 6px 10px 6px;
+  vertical-align: middle;
+}
+
+.rodape-site {
+  background-color: #ffffff;
+  color: #57534e;
+  border-top: 1px solid #d6d3d1;
+  padding: 20px 24px;
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 32px;
+}

@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600&display=swap');
+
+body {
+  font-family: 'Plus Jakarta Sans', Verdana, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: 0.2px;
+  color: #f0f6fc;
+  background-color: #0d1117;
+  margin: 0;
+  padding: 0;
+}
+
+.topo-site {
+  background: linear-gradient(90deg, #0f172a, #1d4ed8, #6b21a8);
+  padding: 18px 24px;
+  border-bottom: 2px solid #38bdf8;
+}
+
+.logo-marca {
+  font-family: 'Chakra Petch', Impact, Arial, sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0 0 10px 0;
+  color: #ffffff;
+}
+
+.logo-marca a {
+  text-decoration: none;
+}
+
+.menu-principal a {
+  display: inline-block;
+  margin-right: 16px;
+  padding: 4px 2px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:link {
+  color: #38bdf8;
+}
+
+a:visited {
+  color: #c084fc;
+}
+
+a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+a:focus {
+  color: #38bdf8;
+  outline: 2px solid #38bdf8;
+}
+
+a:active {
+  color: rgb(250, 204, 21);
+}
+
+.container-principal {
+  width: 90%;
+  max-width: 960px;
+  margin: 24px auto;
+}
+
+.secao-destaque {
+  background-color: #161b22;
+  background-image: url("imagens/banner-press-start.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: scroll;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 64px 40px;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+h1 {
+  font-family: 'Chakra Petch', Impact, Arial, sans-serif;
+  font-size: 3.3rem;
+  text-transform: uppercase;
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #ffffff;
+  text-align: center;
+}
+
+h2 {
+  font-family: 'Chakra Petch', Impact, Arial, sans-serif;
+  font-size: 2rem;
+  color: #38bdf8;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+h3 {
+  font-family: 'Chakra Petch', Impact, Arial, sans-serif;
+  font-size: 1.2rem;
+  color: #f0f6fc;
+  margin-top: 10px;
+  margin-bottom: 6px;
+}
+
+.secao-conteudo {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.secao-conteudo2 {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.bloco-jogo {
+  background-color: rgb(30, 41, 59);
+  border: 1px solid #475569;
+  border-radius: 6px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.capa-jogo {
+  width: 240px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 3px solid #64748b;
+  background-color: #0f172a;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  margin-bottom: 20px;
+  background-color: #161b22;
+}
+
+th,
+td {
+  border: 1px solid #475569;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #0f172a;
+  color: #38bdf8;
+  font-family: 'Chakra Petch', Impact, Arial, sans-serif;
+}
+
+tr:nth-child(even) {
+  background-color: rgb(30, 41, 59);
+}
+
+.link-acao {
+  font-weight: 600;
+}
+
+.central {
+  text-align: center;
+}
+
+.galeria-gifs {
+  text-align: center;
+  margin-top: 12px;
+}
+
+.galeria-gifs img {
+  display: inline-block;
+  width: 200px;
+  height: auto;
+  margin: 0 6px 10px 6px;
+  vertical-align: middle;
+}
+
+.rodape-site {
+  background-color: #161b22;
+  color: #9fb3c8;
+  border-top: 1px solid #30363d;
+  padding: 20px 24px;
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 32px;
+}
